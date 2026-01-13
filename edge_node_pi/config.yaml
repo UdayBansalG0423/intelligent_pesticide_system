@@ -1,0 +1,11 @@
+# edge/config.yaml
+
+capture_interval_sec: 5
+
+camera:
+  device_id: 0
+  width: 640
+  height: 480
+
+sprinkler:
+  enabled: false   # SAFETY: false for Phase 1

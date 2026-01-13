@@ -1,0 +1,5 @@
+venv/
+edge_node_pi/venv/
+__pycache__/
+*.pyc
+.env
